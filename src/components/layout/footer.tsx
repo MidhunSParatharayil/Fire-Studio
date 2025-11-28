@@ -5,7 +5,7 @@ export function Footer() {
     <footer className="mt-20 border-t py-8">
       <div className="container flex max-w-5xl flex-col items-center justify-between gap-6 sm:flex-row">
         <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} Alex Doe. All rights reserved.
+          © {new Date().getFullYear()} John Doe. All rights reserved.
         </p>
         <div className="flex gap-4">
           <Link href="https://linkedin.com" target="_blank" className="text-sm text-muted-foreground transition-colors hover:text-primary">LinkedIn</Link>

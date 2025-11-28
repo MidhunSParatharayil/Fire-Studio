@@ -26,7 +26,7 @@ export function Header() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Check className="h-6 w-6 text-primary" />
             <span className="hidden font-bold sm:inline-block">
-              Alex Doe | QA Engineer
+              John Doe | QA Engineer
             </span>
           </Link>
           <nav className="hidden items-center space-x-6 text-sm font-medium md:flex">
@@ -68,7 +68,7 @@ export function Header() {
               <div className="flex flex-col space-y-4">
                 <Link href="/" className="mr-6 flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
                   <Check className="h-6 w-6 text-primary" />
-                  <span className="font-bold">Alex Doe</span>
+                  <span className="font-bold">John Doe</span>
                 </Link>
                 <nav className="flex flex-col space-y-2">
                   {navLinks.map((link) => (

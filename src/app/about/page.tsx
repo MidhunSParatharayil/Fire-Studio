@@ -15,7 +15,7 @@ export default function AboutPage() {
             About Me
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            I&apos;m Alex Doe, a detail-oriented QA Automation Engineer dedicated to enhancing software quality and reliability.
+            I&apos;m John Doe, a detail-oriented QA Automation Engineer dedicated to enhancing software quality and reliability.
           </p>
           <p className="mt-4 text-muted-foreground">
             With a solid foundation in software testing principles and a passion for coding, I specialize in creating robust automated testing frameworks. My experience spans across various technologies including Selenium, Cypress, and Playwright, and I am proficient in languages like Java and JavaScript.

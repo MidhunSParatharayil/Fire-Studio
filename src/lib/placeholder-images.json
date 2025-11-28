@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "alex-doe-headshot",
-      "description": "Professional headshot of Alex Doe, QA Engineer",
-      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjQyMjI1MjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional headshot"
+      "description": "Professional headshot of John Doe, QA Engineer",
+      "imageUrl": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwcHJvZmVzc2lvbmFsJTIwaGVhZHNob3R8ZW58MHx8fHwxNzE2NDAxODU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male professional headshot"
     },
     {
       "id": "ecommerce-project",

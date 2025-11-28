@@ -5,8 +5,8 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Quality Insights | Alex Doe, QA Engineer',
-  description: 'Portfolio of Alex Doe, a QA Automation Engineer passionate about building robust and reliable software.',
+  title: 'Quality Insights | John Doe, QA Engineer',
+  description: 'Portfolio of John Doe, a QA Automation Engineer passionate about building robust and reliable software.',
 };
 
 export default function RootLayout({
